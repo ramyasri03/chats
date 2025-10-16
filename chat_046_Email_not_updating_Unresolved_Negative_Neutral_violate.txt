@@ -1,0 +1,14 @@
+customer: This is ridiculous! My email hasn't updated in hours, I'm missing critical messages. What is going on?!
+agent: What client are you using?
+customer: I'm using Outlook, the company standard! It's completely stuck, no new emails showing up. I’ve rebooted my computer twice!
+agent: Have you tried logging out and back into your email client?
+customer: Of course, I did that already! It made no difference. This is incredibly frustrating, I have deadlines!
+agent: Please check your internet connection.
+customer: My internet is perfectly fine! Everything else works. It's just my email. Is anyone even listening to me?
+agent: It might be a server-side synchronization delay.
+customer: A "delay"? It's been hours! I need this fixed NOW. This is unacceptable.
+agent: We have completed standard troubleshooting steps. I will escalate this to a higher team.
+customer: What does that even mean? How long will that take? Am I just supposed to wait indefinitely?
+agent: They will investigate the server logs. I don't have an estimated time.
+customer: So, you're telling me you can't help me, and I just have to sit here without email? This is terrible service!
+agent: Your ticket will be updated.

@@ -1,0 +1,10 @@
+customer: Hello, I am having an issue with the upgrade link on my account. It does not seem to be working.
+agent: Account details. Now.
+customer: My name is [Customer Name], email [customer email]. The link is for the premium subscription upgrade.
+agent: Did you try another browser? Clear cache?
+customer: Yes, I tried Chrome and Edge. I also cleared my cache and cookies on both. The link just refreshes the current page or shows an error.
+agent: So you're saying it just doesn't work. We get that a lot. What do you want me to do?
+customer: I would like to upgrade my account. The link provided is not functional. I need assistance completing the upgrade.
+agent: Not my problem if the system is buggy. You want to upgrade, try later.
+customer: This is not helpful. Can I speak to someone else, please? This is a persistent issue.
+agent: Fine. I'll escalate it. Don't expect a quick fix.

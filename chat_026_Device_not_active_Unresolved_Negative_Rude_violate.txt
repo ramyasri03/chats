@@ -1,0 +1,11 @@
+customer: This is absolutely infuriating! My device isn't active again! I've been trying to log in for an hour, and I have a huge deadline!
+agent: Yeah, what about it? What's inactive?
+customer: My work laptop! The one you guys just set up last week! It says "device not active" every time I try to log on. This is a joke!
+agent: Did you restart it? That's usually the first step.
+customer: Of course I restarted it! Multiple times! It's not a simple restart issue; it's literally blocking me from using it. I need this fixed NOW!
+agent: Look, if it's inactive, it's inactive. We can't just flip a switch from here.
+customer: But I can't work! This is critical! Can't you see what the status is? Can you reactivate it remotely or something?
+agent: Remote activation isn't a thing for inactive devices. You'll have to bring it in or ship it back.
+customer: Bring it in? Are you serious?! That's going to take days! I don't have days!
+agent: Your problem then. That's the process. Nothing else I can do from here.
+customer: So, you're just telling me to deal with it? This is completely unacceptable!

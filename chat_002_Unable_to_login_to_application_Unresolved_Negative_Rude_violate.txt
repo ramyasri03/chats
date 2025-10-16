@@ -1,0 +1,15 @@
+customer: I can't believe this! I'm completely locked out of the application again! This is ridiculous, I need to get work done.
+agent: Yes? What's the problem?
+customer: The problem is I can't log in! It just keeps saying 'invalid credentials' no matter what I type. I've tried multiple times. I'm so fed up with this.
+agent: Did you try resetting your password? That's usually it.
+customer: Of course, I did! That's the first thing anyone would do! It still doesn't work. This happens constantly, why isn't it fixed?
+agent: Look, if the password reset didn't work, then it's probably on your end. Are you sure you're typing it correctly?
+customer: Are you serious? I'm staring at the keyboard! I've been using this system for years, I know how to type! This is beyond frustrating; I have a deadline!
+agent: Well, I don't see any widespread outages. Your account seems fine from here. Must be user error.
+customer: User error? So you're saying it's my fault? This is absolutely unacceptable customer service! Can you not even check anything on your side?
+agent: I've already checked. Nothing. Your issue isn't critical. We're busy. Try again later.
+customer: "Try again later"? Are you kidding me? This is urgent! I need access *now*!
+agent: (a pause) There's nothing more I can do if you insist it's not the password. It's a known issue that sometimes it takes a while for password resets to sync. Just wait.
+customer: So I'm just supposed to wait? What kind of help is this? This is completely unhelpful!
+agent: That's the procedure. We're done here.
+customer: We are not done! My problem isn't fixed! This is infuriating!

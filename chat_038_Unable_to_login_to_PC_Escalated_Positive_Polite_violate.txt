@@ -1,0 +1,23 @@
+customer: Oh my goodness, hello there! I am just buzzing with excitement for this new project, but I've hit a tiny snag. My PC isn't letting me log in! It's super weird, everything was fine yesterday!
+
+agent: Good day. Could you please describe what happens when you attempt to log in?
+
+customer: Well, I type in my password, and it just says, "The username or password is incorrect." But I know it's right! I've typed it a dozen times, and I'm usually so good with passwords! This project is waiting for me!
+
+agent: Have you tried restarting your computer entirely, not just logging out?
+
+customer: Oh, absolutely! I've done the full reboot thing twice already. Still no luck. It's like my PC has forgotten who I am! Haha!
+
+agent: I understand. Have you by any chance tried a different keyboard, or checked if Caps Lock is engaged?
+
+customer: Yes, checked Caps Lock! And I'm using my trusty ergonomic keyboard, which has never failed me before. This is truly perplexing! I'm so eager to get started.
+
+agent: Please try to reset your password via the self-service portal, if that is an option for you.
+
+customer: I tried that earlier, and it gave me an error too! Said it couldn't verify my identity or something. It's a whole mystery! I need to access my files for this launch!
+
+agent: Alright. It seems we need to escalate this matter to our Level 2 team for further investigation.
+
+customer: Oh, okay! What will happen next? Will I be able to get in soon? My creative juices are flowing!
+
+agent: They will reach out to you. This call is now escalated.

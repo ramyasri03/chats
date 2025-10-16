@@ -1,0 +1,15 @@
+customer: I cannot log in to the application. It's showing "Invalid credentials."
+agent: Service desk, how may I assist you?
+customer: I'm trying to access the main company application, but it keeps saying "Invalid credentials." I'm sure I'm using the right password.
+agent: Have you attempted to reset your password recently?
+customer: Yes, I reset it yesterday through the portal, and I'm using that new password. The issue persists.
+agent: Perhaps you could try clearing the cache and cookies in your web browser?
+customer: I'm using the dedicated desktop application, not a browser. I've even reinstalled it this morning.
+agent: I see. Have you confirmed that your Caps Lock key is not accidentally engaged?
+customer: Yes, I've checked that. It's definitely off. My colleagues can log in without any problems.
+agent: Understood. This seems to be an issue specific to your user account.
+customer: What should be the next step then? Can you check my account status or something?
+agent: I'm afraid I cannot see specific account details from my end for that application. This will need further investigation.
+customer: So what happens now? Will someone contact me, or do I need to follow up?
+agent: We'll see. We'll look into it, I suppose.
+customer: Okay.

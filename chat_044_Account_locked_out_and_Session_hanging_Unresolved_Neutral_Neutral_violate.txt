@@ -1,0 +1,14 @@
+customer: My account is locked out, and my current session is hanging when I try to log in.
+agent: Can I get your username?
+customer: It's `johndoe`. I tried resetting my password but the session just freezes.
+agent: Okay. Have you cleared your browser cache and cookies?
+customer: Yes, I did that. And I tried a different browser as well. The issue persists.
+agent: Did you attempt to log in after clearing the cache?
+customer: Yes, multiple times. The login screen loads, but after entering credentials, it just hangs, and eventually, the account gets locked again.
+agent: Hmm. Sometimes this happens with network issues. Are you on a stable connection?
+customer: My internet is working fine for other applications. This seems specific to your system.
+agent: Right. The system might be experiencing high load. You should try again in about an hour.
+customer: I need access now for a critical task. Is there no immediate solution or a way to unlock it?
+agent: Not at the moment if it's a system issue. We don't have a direct unlock tool for this type of hang.
+customer: So, I just wait? My work is blocked.
+agent: That's the recommendation. I've noted it.

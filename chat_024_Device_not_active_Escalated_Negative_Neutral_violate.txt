@@ -1,0 +1,27 @@
+customer: My device isn't working! It says 'not active' and I can't do anything with it. This is ridiculous!
+
+agent: What device are you referring to?
+
+customer: My new tablet! The one I just bought last week! It won't connect, no apps, nothing. Just that stupid 'device not active' message.
+
+agent: Have you tried restarting the device?
+
+customer: Of course, I've restarted it a dozen times! That's the first thing anyone does. It hasn't helped one bit. I need it for work, this is costing me time and money!
+
+agent: Check your internet connection. Ensure it's stable.
+
+customer: My internet is perfectly fine! All my other devices are working. This is clearly an issue with *your* device or activation process. Are you even listening to me?
+
+agent: The activation process usually completes automatically. Are there any error codes?
+
+customer: No specific codes, just the 'device not active' prompt. It's been like this for hours. This is completely unacceptable support! I bought this expecting it to work!
+
+agent: I understand.
+
+customer: No, you don't understand! This is infuriating. I need this fixed NOW. What are you going to do about it? Give me a real solution!
+
+agent: I will escalate this to the advanced technical team. Please wait for them to contact you.
+
+customer: So I just wait? How long? This is pathetic!
+
+agent: Escalated.

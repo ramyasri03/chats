@@ -1,0 +1,10 @@
+customer: I am experiencing an issue with the upgrade link on my account. When I click it, nothing happens.
+agent: Yes? What about it?
+customer: I am attempting to upgrade my subscription tier. The 'Upgrade Now' button does not respond when clicked.
+agent: So? It's probably your computer. Clear your cache or something.
+customer: I have tried clearing my cache and cookies. I've also attempted it on two different browsers, Chrome and Edge. The link remains unresponsive.
+agent: Look, if it's not working, it's not working. What do you expect me to do about it right now?
+customer: I am looking for assistance or information regarding why the link is non-functional, or an alternative method to upgrade my account.
+agent: There's no alternative. Just try again later. We don't have a magic fix for broken links.
+customer: So, there is no immediate resolution or any steps I can take?
+agent: Nope. Call back if it's still broken in a week. Goodbye.

@@ -1,0 +1,21 @@
+customer: Hello there! I am just SO excited to get my day started, but my multifactor authentication is giving me a little trouble this morning. It's usually super reliable, but today it just won't let me through!
+
+agent: Good morning! My name is Alex, and I understand you're experiencing an issue with your multifactor authentication, preventing you from accessing your accounts. Please rest assured, I'll do my very best to help you get this sorted out. To begin, could I please get your full name, employee ID, and contact email?
+
+customer: Absolutely! My name is Emily Johnson, my employee ID is EJ007, and you can reach me at emily.johnson@company.com. Thanks so much for your help, Alex!
+
+agent: Thank you, Emily. Just a moment while I quickly check your previous case history to get up to speed. *(Pause)* Alright, I see no recent related issues. So, to clarify, your usual MFA method isn't working. Could you please confirm which device you're using for MFA, and which specific authenticator app, if any?
+
+customer: It's my iPhone, and I'm using the Microsoft Authenticator app. When I try to log in, it just says 'Approving...' indefinitely or gives an error, but no notification appears on my phone.
+
+agent: Thank you for that detail, Emily. Have you tried closing and reopening the Microsoft Authenticator app, or perhaps restarting your iPhone entirely? Sometimes a simple refresh can resolve these kinds of temporary glitches.
+
+customer: Oh, I tried restarting my iPhone just before I called, and I've closed and reopened the app a few times. No luck there, unfortunately! Still stuck on 'Approving...'.
+
+agent: I appreciate you trying those steps, Emily. My apologies that didn't resolve it immediately. Could you please try manually syncing the time on your iPhone and then attempting a login again? Sometimes a slight time discrepancy can cause MFA issues.
+
+customer: Okay, just did the time sync. I'm going to try logging in again... Still no progress, Alex! It's just hanging there. This is quite persistent!
+
+agent: Thank you for your patience and for trying those steps, Emily. It seems we've exhausted the standard initial troubleshooting. As this issue persists despite our attempts, I'll need to create a support ticket and escalate this to our Tier 2 team for further investigation. They have more advanced diagnostic tools.
+
+agent: I've created ticket number **SRX-78901**. The Tier 2 team will review this and contact you directly within the next 24 business hours. I am truly sorry we couldn't resolve this for you immediately today, but they will be able to dive deeper into the root cause.

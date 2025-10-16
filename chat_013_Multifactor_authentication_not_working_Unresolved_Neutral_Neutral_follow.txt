@@ -1,0 +1,33 @@
+customer: My multifactor authentication is not working when I try to log in.
+
+agent: Hello, this is Alex from IT Support. How may I help you?
+
+customer: Yes, I can't log in because the MFA isn't working.
+
+agent: I understand you're having trouble with your multifactor authentication. To confirm, you're unable to complete the second step of verification to access your account?
+
+customer: That is correct. It's just not going through.
+
+agent: Thank you for confirming. We'll work to get this resolved for you. To begin, could you please provide your full name, employee ID, and your company email address?
+
+customer: My name is [Customer Name], ID [ID Number], and my email is [email address].
+
+agent: Thank you, [Customer Name]. Let me quickly check your account for any previous related issues.
+
+agent: Okay, no prior issues found. When did this issue begin, and are you receiving any specific error messages? Also, which method are you trying to use for MFA, like the app notification or a text code?
+
+customer: It started this morning. There's no specific error, it just spins or says 'failed to authenticate'. I'm trying to use the authenticator app notification.
+
+agent: I see. Have you tried restarting your device or reinstalling the authenticator app?
+
+customer: Yes, I've tried both. The issue persists.
+
+agent: Understood. Since the basic troubleshooting steps haven't resolved the issue, I'm creating a ticket to escalate this to our L2 support team. Your ticket number is INC78901.
+
+customer: Okay.
+
+agent: The L2 team will review the logs and contact you within the next 4 hours with further steps or a resolution. Does that work for you?
+
+customer: Yes, that works.
+
+agent: Thank you for your patience, [Customer Name]. You may receive a short survey about your interaction today; your feedback is appreciated.

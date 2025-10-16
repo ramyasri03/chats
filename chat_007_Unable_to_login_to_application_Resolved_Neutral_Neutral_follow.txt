@@ -1,0 +1,14 @@
+customer: I am unable to log in to the application.
+agent: Hello, thank you for contacting IT Support. My name is Alex. Could I please have your full name, employee ID, and email address for verification?
+customer: My name is John Smith, employee ID 54321, and my email is john.smith@company.com.
+agent: Thank you, John. I understand you are experiencing an issue logging in to an application. To confirm, is this for the 'Project Management' application?
+customer: Yes, that's correct. The Project Management application. It says "Access Denied" every time I try.
+agent: Thank you for clarifying, John. I will certainly help you with this. When did you first notice this issue, and have you attempted to log in using a different browser or an incognito window?
+customer: It started about an hour ago. I've only tried my regular browser.
+agent: Please try accessing the Project Management application in an incognito or private browsing window now. This often helps identify if the issue is related to cached browser data.
+customer: Okay, I'm trying that... It worked! I can log in successfully now.
+agent: Excellent, John. It seems clearing the browser's temporary data or using a fresh session resolved the login issue for you.
+customer: Yes, it's working fine now.
+agent: I've created a service ticket for this interaction, reference number **INC-67890**. Are you satisfied with the resolution, and may I proceed to close this ticket for you?
+customer: Yes, please close it. Thank you for your help.
+agent: You're welcome, John. The ticket has been closed. You may receive a short survey about your support experience; your feedback is greatly appreciated. Have a good day.

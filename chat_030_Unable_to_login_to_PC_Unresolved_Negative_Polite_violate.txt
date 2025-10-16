@@ -1,0 +1,16 @@
+customer: This is ridiculous! I can't log in to my PC! It's urgent, I have a meeting in five minutes and this thing just won't work!
+agent: Please provide your username.
+customer: My username is [customer_username]. It keeps saying 'Incorrect password' even though I know it's right! I've tried multiple times!
+agent: Thank you. And what is the exact error message you are seeing on the screen?
+customer: It's literally "The username or password is incorrect." I'm telling you, it's not! I use this password every single day!
+agent: I understand this is frustrating. Have you tried restarting your computer? Sometimes a simple reboot can resolve these issues.
+customer: Of course I've tried restarting! Multiple times! It's not a 'simple' issue if it's still doing this after reboots! I'm wasting valuable time here!
+agent: My apologies for the inconvenience. Is your PC connected to the network? Are you seeing any network connectivity issues?
+customer: The network is perfectly fine! My other devices are working. This is just my PC login! Can you just fix it?
+agent: Have you checked if the CAPS lock key is on? Sometimes users accidentally enable it.
+customer: Are you kidding me right now? CAPS lock? No, it's not on! I'm not an idiot!
+agent: I assure you, I'm just going through standard troubleshooting steps. It appears to be a persistent issue. Do you recall if any updates were installed recently?
+customer: How would I know? It just broke! I need access to my files, this is unacceptable!
+agent: This is a bit unusual. Since we can't seem to identify the root cause quickly, I recommend a password reset, but that requires another team. I can transfer you.
+customer: A password reset? So I can't even get back into my computer right now? This is completely unhelpful!
+agent: I apologize, sir. It seems this issue will require further investigation by our specialized team. We will need to create a deeper ticket for that.

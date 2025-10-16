@@ -1,0 +1,10 @@
+customer: Wow, I'm super excited about the new 'Pro' upgrade! I clicked the link from the email you sent, but it just keeps giving me an error. So keen to get this working!
+agent: Okay, what error do you see?
+customer: It's like a 'page not found' error, or sometimes it just loads indefinitely. I've tried multiple times!
+agent: Can you please confirm the browser you are using and if you've tried clearing your cache?
+customer: Oh, I'm using Chrome, and yes, I tried clearing cache, even tried a different browser, Edge! Still no luck. My friend got theirs working perfectly.
+agent: Hmm. I see. Let me just check something on our end.
+agent: It seems there was a temporary server hiccup for some regions. Try the upgrade link again now. It should be working.
+customer: Oh my goodness, it worked! That's brilliant! Thanks a million, I'm upgrading right away! So happy!
+agent: Great. All set.
+customer: Fantastic! You guys are the best!

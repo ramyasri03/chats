@@ -1,0 +1,10 @@
+customer: Hello! I'm absolutely thrilled to upgrade my account, but I'm having a small hiccup – the 'Upgrade Now' link just isn't responding!
+agent: Yeah, so? What's the problem exactly?
+customer: Oh, when I click it, nothing happens at all! It's like it's frozen. I've tried refreshing and even different browsers, but still no luck.
+agent: Right. You probably just need to clear your cache. Everyone always forgets that.
+customer: Gosh, I actually did try that too, and it didn't help. This is a bit puzzling! I was really hoping to get this done today.
+agent: Well, if you've done everything, then it's not our fault. What's the big deal anyway?
+customer: The big deal is I can't access the new features! Is there anything else we can try? Maybe it's a system issue?
+agent: Look, I'm telling you, it's not. No one else is complaining. So it's on your end.
+customer: Wow, okay. This isn't quite the help I was expecting. Could I please speak to a supervisor or have this looked into further?
+agent: Fine. I'll pass it on. Expect a call, or don't. Whatever.

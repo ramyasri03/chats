@@ -1,0 +1,14 @@
+customer: This is absolutely ridiculous! I can't log into my PC again. It just keeps saying my password is wrong!
+agent: Thank you for calling. Are you experiencing issues with your login credentials?
+customer: Yes, obviously! I've typed my password ten times; I know it's correct. I have important work to do!
+agent: I understand this is frustrating. Have you tried restarting the computer by holding the power button?
+customer: Of course, I've restarted it three times! Still comes back to the same login screen, mocking me.
+agent: Alright, sir. Have you checked if Caps Lock is enabled?
+customer: Are you serious? My Caps Lock is off, and the keyboard works fine. This is clearly a system issue.
+agent: My apologies, sir. We can try resetting your password from our end. Would you like to proceed?
+customer: I don't want to reset my password, I want to use my current one! Can't you just fix what's broken?
+agent: I understand your concern. However, a password reset is often the quickest first step to resolve login difficulties.
+customer: This isn't helping me log in *now*. I need access immediately. This is utterly useless!
+agent: I'm truly sorry, but without being able to verify your current password, a reset is the next logical step.
+customer: Fine, just forget it. I'll figure it out myself. This is a complete waste of my time.
+agent: As you wish, sir. Please feel free to call us back if you change your mind about the password reset.

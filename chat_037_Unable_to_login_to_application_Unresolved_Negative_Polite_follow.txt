@@ -1,0 +1,27 @@
+customer: I am so fed up! I've been trying to log into this application for an hour and it just WON'T work. This is ridiculous!
+
+agent: Good morning! My apologies for the trouble you're experiencing. I understand how frustrating it can be when technology doesn't cooperate. To start, could I please get your full name, email address, and a contact number for verification?
+
+customer: It's [Customer Name], email is [customer@email.com], and phone is [123-456-7890]. Honestly, this application is always buggy.
+
+agent: Thank you, [Customer Name]. I've verified your details. So, just to confirm, you're currently unable to log into the application, correct? And you mentioned you've been trying for about an hour?
+
+customer: Yes, exactly! It just says "Authentication failed" or sometimes it just hangs. What a waste of my time.
+
+agent: I completely understand your frustration, [Customer Name]. We'll certainly get to the bottom of this for you. Could you please tell me if you're receiving any specific error message, and which browser you are using?
+
+customer: Sometimes it's "Authentication failed," other times it's nothing. I'm using Chrome. I've even tried Firefox, same issue!
+
+agent: Thank you for that information. Have you recently tried clearing your browser's cache and cookies, or attempting to log in using an incognito window?
+
+customer: Yes, I tried clearing the cache! It didn't do anything. And incognito mode just brings up the same failure. Nothing is working!
+
+agent: I appreciate you trying those steps, [Customer Name]. Since the standard troubleshooting hasn't resolved the issue, it suggests a deeper problem. I'm going to create a support ticket for this immediately and escalate it to our technical team for further investigation.
+
+customer: So, you're saying you can't fix it right now? How long will this take? I need access!
+
+agent: I sincerely apologize that we couldn't resolve it instantly, [Customer Name]. Your case has been escalated, and our team will investigate promptly. You'll receive an email update within the next 2-4 business hours. Your ticket number is INC-789012.
+
+customer: Fine. Just get it fixed.
+
+agent: Absolutely, [Customer Name]. We're taking full ownership of this and will work to resolve it as quickly as possible. Please keep an eye on your email for updates. Is there anything else I can assist you with today, apart from this login issue?

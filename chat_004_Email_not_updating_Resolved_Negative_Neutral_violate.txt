@@ -1,0 +1,14 @@
+customer: My email is completely broken! It hasn't updated in hours, this is ridiculous. I'm missing important stuff!
+agent: What email client are you using?
+customer: Does it matter? It's my work email, Outlook, but the web version isn't working either. Nothing's updating! This is a nightmare.
+agent: Have you tried clearing your browser cache and cookies?
+customer: Seriously? That's your solution? I already did that, obviously! This has been going on for ages!
+agent: Please try restarting your computer.
+customer: Restart my computer? I've done that twice already! What kind of support is this? My whole day is ruined!
+agent: Check your internet connection. Ensure there are no network issues on your end.
+customer: My internet is fine! Everything else works. It's just my email. Is there an outage or something you guys aren't telling us?
+agent: No reported outage. Can you try logging in from an incognito window?
+customer: Fine, I'll try it, but I bet it won't do anything. This is so frustrating.
+customer: Oh, wow. It actually loaded. I can see my new emails now.
+agent: Issue resolved.
+customer: Yeah, resolved. But seriously, "incognito"? This shouldn't be so hard.

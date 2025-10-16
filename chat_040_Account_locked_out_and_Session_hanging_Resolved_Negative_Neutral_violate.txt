@@ -1,0 +1,11 @@
+customer: This is absolutely ridiculous! My account is locked out AGAIN and my session is completely frozen. I can't get anything done!
+agent: User ID?
+customer: It's JSmith789. This is the third time this week! And I'm stuck on a screen right now, just staring at a spinning wheel.
+agent: Account locked. Have you attempted a password reset?
+customer: Of course, I tried! But when I try, the system just hangs. That's the *other* problem! It's not just locked, I can't even get to the reset page.
+agent: Clear browser cache and cookies. Then try the password reset link again.
+customer: Seriously? I just did that an hour ago for a *different* issue! This is such a waste of my time. Okay, fine. (pause) Still hanging. It just won't load anything after I click the 'forgot password' link.
+agent: Understood. A temporary unlock has been applied to JSmith789. Your session should be cleared. Attempt login now.
+customer: (pause) Okay, it's letting me in. And the session isn't hanging anymore. Finally!
+agent: Issue resolved.
+customer: Yeah, resolved for now, I guess.

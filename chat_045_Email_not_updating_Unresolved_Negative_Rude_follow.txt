@@ -1,0 +1,14 @@
+customer: This is ridiculous! My email hasn't updated for hours. I can't receive anything important. What is going on with your system?!
+agent: Name? Account ID? What's the problem?
+customer: My name is Jane Doe, ID 12345. And I just told you, my email isn't updating! I'm missing critical messages. This is completely unacceptable.
+agent: Did you restart your computer?
+customer: Of course, I did! Do you think I'm an idiot? I've tried everything on my end. This is clearly a system issue.
+agent: We haven't reported any system issues.
+customer: Well, there's definitely an issue with *my* email then! I need this fixed immediately. I have deadlines!
+agent: We'll open a ticket. It's Case #789012. We'll get to it.
+customer: "Get to it"? When? I need an actual timeframe. This is impacting my work! Can I speak to someone who can actually help?
+agent: It's in the queue. There's no ETA. This is the process.
+customer: No ETA isn't an answer! This is horrible service. What am I supposed to do in the meantime? Just wait indefinitely?
+agent: Yes. It's unresolved for now.
+customer: This is outrageous! I expect a call back with a solution, not this dismissive attitude.
+agent: We'll contact you if there's an update.

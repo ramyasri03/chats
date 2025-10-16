@@ -1,0 +1,10 @@
+customer: I am unable to log in to the application. When I enter my credentials, the screen refreshes without logging me in.
+agent: So, you tried what, exactly? Did you restart your machine?
+customer: Yes, I restarted my computer and attempted to log in again. The problem remains the same.
+agent: Right. Clear your browser cache. That fixes most things. Just do it.
+customer: I have cleared the cache and cookies for my primary browser. The login attempt was still unsuccessful.
+agent: Use incognito mode. Or just switch browsers.
+customer: I used incognito mode in a different browser, and it allowed me to log in. It appears the issue is resolved for now.
+agent: K. It's fixed.
+customer: Thank you for the assistance.
+agent: Whatever. Closing this.

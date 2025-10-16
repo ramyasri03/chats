@@ -1,0 +1,19 @@
+customer: Oh my goodness, I'm practically vibrating with excitement for this new project, but I can't log into my PC! It's showing 'incorrect password' even though I'm absolutely sure I'm typing it correctly!
+
+agent: What is your username?
+
+customer: It's [username]! And I've tried typing it so carefully, I've even tried caps lock on and off – it's just not working for my super important new venture!
+
+agent: Please restart your computer.
+
+customer: Oh, I already did that, twice! With so much hope each time! Still the same 'incorrect password' message. I need to get in there to revolutionize the world!
+
+agent: Attempt to reset your password via the self-service portal.
+
+customer: Hmm, I tried that too, but it seems to require me to be logged in to my system to reset, which is the problem! It's like a joyful puzzle I can't quite solve yet!
+
+agent: The portal does not require you to be logged into the PC itself. Check the forgot password link.
+
+customer: Oh, I see! I tried it, but it's asking for a verification code from my email, and guess what? I can't access my email because... I can't log into my PC! It's an adventure!
+
+agent: This requires IT escalation. We will create a ticket.

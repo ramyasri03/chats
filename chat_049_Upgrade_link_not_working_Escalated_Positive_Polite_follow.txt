@@ -1,0 +1,19 @@
+customer: Hi there! I'm so excited about upgrading, but the link isn't working at all!
+
+agent: Good morning! My name is Alex. May I please verify your full name, email, and phone number to assist you?
+
+customer: Emily Johnson, emily.j@example.com, and 555-123-4567.
+
+agent: Thank you, Emily. So, the upgrade link isn't functioning, is that right? I assure you we'll fix this. I've opened ticket SR-001-XYZ. Could you tell me your browser and if you see an error?
+
+customer: Yes, exactly! I've tried Chrome and Safari on my laptop. Just a blank page, no error.
+
+agent: Thanks, Emily. I've noted that. Have you tried clearing your browser's cache or using an incognito window?
+
+customer: Oh, I hadn't thought of incognito! Tried it now, still a blank page. So odd!
+
+agent: I appreciate you trying that, Emily. Since the issue persists, I'll escalate this to our specialized technical team. They will contact you directly within 24-48 hours via email. Your ticket number is SR-001-XYZ. You might also receive a brief survey about your experience.
+
+customer: A specialized team sounds great! Thanks, Alex!
+
+agent: You're most welcome, Emily. Our team will be in touch soon. Have a wonderful day! Escalated.

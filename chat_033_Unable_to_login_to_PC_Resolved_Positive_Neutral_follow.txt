@@ -1,0 +1,15 @@
+customer: Good morning! I'm so excited for my day, but I can't log into my PC! It's not accepting my password.
+agent: Good morning. Thank you for contacting IT. My name is Alex. May I please have your full name and employee ID for verification?
+customer: Of course! It's [Customer Name], Employee ID [ID].
+agent: Thank you, [Customer Name]. You're unable to log into your PC, as your password isn't accepted. Is that right?
+customer: Yes, exactly! I'm positive I'm typing it correctly.
+agent: I can certainly help. Before we proceed, I'm quickly checking your account history. Are you seeing any error messages, or did you recently change your password?
+customer: No error message, just "incorrect password." And no recent password change.
+agent: Understood. Please try rebooting your PC and reattempting login. Also, confirm Caps Lock is off.
+customer: Okay, rebooting... And checking Caps Lock. Oh! It worked! I'm in! Thank you so much!
+agent: Excellent. I'm glad you're logged in. A ticket, 1234567, has been created. We'll close it as the issue is resolved. Does that work for you?
+customer: Perfect! Thanks again, Alex!
+agent: You're welcome, [Customer Name]. Would you like a feedback link sent to your email?
+customer: Yes, please!
+agent: Thank you for your time. Have a great day.
+customer: You too!

@@ -1,0 +1,12 @@
+customer: My multifactor authentication is not working. I am unable to log in.
+agent: Yeah, so? What's the problem?
+customer: When I enter my credentials, the MFA prompt appears, but no push notification comes to my phone, and the code from the authenticator app is rejected.
+agent: Did you try restarting your phone? Everyone does that first.
+customer: Yes, I did. I've also reinstalled the authenticator app.
+agent: And? Still not working? Look, these things just glitch sometimes. It's probably on your end.
+customer: I need to access my work system. It's been like this for over an hour.
+agent: What do you want me to do? I can't force your phone to work. It's probably just a service outage or something. Try again later.
+customer: Is there a way to reset it or check my account status?
+agent: No. Just wait it out. Nothing I can do from here. System's probably overloaded. Case closed.
+customer: But I can't log in at all.
+agent: Your problem.

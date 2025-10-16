@@ -1,0 +1,15 @@
+customer: My multifactor authentication is not working when I try to log in. I'm using the correct password.
+agent: Yeah, and? What's the problem?
+customer: The MFA prompt isn't coming through to my phone. It just says "Verification failed."
+agent: Did you even check your signal? Or is your phone just dead?
+customer: My phone has full signal, and it's charged. Other notifications are coming through fine.
+agent: So you're saying our system is broken. Highly unlikely.
+customer: I'm just stating the issue. I've tried restarting my computer and the authenticator app.
+agent: Well, what else do you want me to do? Did you uninstall and reinstall the app?
+customer: No, I haven't done that. Is that necessary?
+agent: Just do it. Then tell me if it works. I don't have all day.
+customer: I did that, and it's still not working. Same message. "Verification failed."
+agent: Look, it's always user error. You're probably doing something wrong.
+customer: I need to access my work. This is preventing me from logging in. Can I speak to someone else?
+agent: Fine. I'll pass it to someone who deals with these basic issues. Expect a call.
+customer: Thank you.

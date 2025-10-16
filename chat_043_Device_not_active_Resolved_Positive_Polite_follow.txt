@@ -1,0 +1,17 @@
+customer: Hi! I just got my new super-fast internet device and I'm so excited to set it up, but it's showing 'not active'! Can you help me get it going?
+agent: Hello there! My name is Alex. I understand you're excited about your new internet device, and I can certainly help get that 'not active' message sorted for you. To begin, could you please provide your full name, phone number, and email address for verification?
+customer: Of course! It's [Customer Full Name], [Phone Number], and [Email Address]. Thanks so much, Alex!
+agent: Thank you, [Customer First Name]. I've verified your details. So, just to confirm, your new device is showing as 'not active' and you're keen to get connected? I've checked your account and don't see any recent activation attempts.
+customer: Exactly! I'm ready to surf the web!
+agent: Wonderful! I understand how thrilling it is to get a new device working. Please don't worry, I'll take full ownership of this and get you connected. I'm creating a support ticket for this right now. Could you please try a simple restart of the device by unplugging it for 30 seconds and then plugging it back in?
+customer: Wow, already did that, but I'll do it again right now! Be right back... Okay, done! Still says 'not active' though.
+agent: Thank you for trying that, [Customer First Name]. It seems we need to push the activation signal from our end. Please keep the device powered on. I'm initiating the activation sequence now. This usually takes just a couple of minutes.
+customer: Fingers crossed! This is going to be amazing!
+agent: It should be active very shortly. *[Pause for a moment, simulating system action]* ... Alright, the activation signal has been sent. Could you please check the device now and let me know if the status has changed?
+customer: YES! It's green! It says 'Active'! You're a superstar, Alex! Thank you, thank you!
+agent: That's fantastic news, [Customer First Name]! I'm delighted to hear your device is now active and ready to go. I've documented all the steps taken and the successful activation in your ticket.
+customer: Awesome!
+agent: Since your device is now active and the issue is resolved, are you happy for me to close this support ticket for you?
+customer: Definitely! Close it!
+agent: Excellent. Your ticket number is INC-20240723-001. You'll receive an email summary shortly. Also, your feedback is very important to us, and you might receive a short survey about your experience. Thank you for reaching out, and enjoy your new device! Have a wonderful day, [Customer First Name]!
+customer: You too, Alex! Thanks again!

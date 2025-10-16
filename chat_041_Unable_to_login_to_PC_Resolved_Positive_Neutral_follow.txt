@@ -1,0 +1,15 @@
+agent: IT Support, Alex speaking. How may I assist?
+customer: Hello Alex! My computer isn't letting me log in this morning. So odd!
+agent: I understand you cannot log into your PC. Please provide your full name and employee ID for verification.
+customer: Jane Doe, ID JD12345. Thanks!
+agent: Thank you, Jane. I'll help resolve this. Any error message, or just password not accepted?
+customer: It says "The username or password is incorrect." I'm sure it's right!
+agent: Thank you. Please try restarting your computer; also ensure Caps Lock is off.
+customer: Good idea! (Pauses) Still the same. Caps Lock is off.
+agent: Your account might be locked. I will unlock it and initiate a password reset. Check your email for a temporary password.
+customer: Brilliant! A fresh start! Thanks, Alex! Checking email now.
+agent: You're welcome, Jane. Reset initiated. Use temporary password, then set new one. Ticket IT123456 created.
+customer: Wonderful! Email received! Logging in... Success! I'm in! You're a lifesaver!
+agent: Excellent, Jane. Glad we resolved this. May I close this ticket? A survey may follow.
+customer: Yes, please! Incredibly helpful! Thanks, Alex! Have a fantastic day!
+agent: You too, Jane. Goodbye.

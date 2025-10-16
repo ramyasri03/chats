@@ -1,0 +1,15 @@
+customer: This is absolutely infuriating! I've been trying to upgrade my plan for over an hour, and the upgrade link just DOESN'T WORK! What is going on?!
+agent: Issue? State it.
+customer: I just told you! The upgrade link on your website is broken! Every time I click it, nothing happens. It's so frustrating trying to give you my money!
+agent: Browser? Cache cleared?
+customer: Yes, I've tried Chrome, Firefox, cleared my cache, everything! It's not my computer, it's your broken link!
+agent: Server issue on our end. Try again later.
+customer: "Try again later"? Are you kidding me? I need this done now! I have a deadline! This is ridiculous!
+agent: Or use the old portal link.
+customer: What "old portal link"? Where is that even supposed to be? Your website is a maze, and nothing works!
+agent: It's there somewhere.
+customer: This is absolutely useless. You're no help at all! Can you just fix the link?
+agent: Link has been refreshed. Try it now.
+customer: Wait, really? Just like that? Are you sure it's fixed? Because I literally just tried it again a minute ago.
+agent: Yes. Resolved.
+customer: (sighs) Fine. I'll check. If it's still broken, I'm canceling my service.

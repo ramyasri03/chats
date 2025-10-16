@@ -1,0 +1,14 @@
+customer: My device is not active. It was working yesterday.
+agent: Account ID?
+customer: It's 555-123-4567.
+agent: Device serial number?
+customer: SN: AB123CD45EF.
+agent: Checking. It shows inactive on our system.
+customer: Yes, that's what I said. Can you activate it?
+agent: Do a power cycle on the device.
+customer: Okay, I have turned it off and on.
+agent: Check now.
+customer: It is active now. The indicator light is green.
+agent: Good.
+customer: So, it's resolved?
+agent: Yes.

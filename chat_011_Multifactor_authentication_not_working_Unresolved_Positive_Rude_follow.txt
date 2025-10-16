@@ -1,0 +1,23 @@
+customer: Hello there! I'm just so thrilled to finally get this multifactor authentication set up, but I'm having a tiny hiccup getting it to work. It's an exciting new security feature!
+
+agent: Yeah, hi. Name? Email? Phone? Quickly.
+
+customer: Oh, absolutely! My name is Alex Johnson, and my email is alex.johnson@example.com. You can reach me at 555-123-4567. So excited to get this resolved!
+
+agent: Right. Alex Johnson. Okay. So, what's wrong with your "exciting" multifactor?
+
+customer: Well, when I try to log in, I expect a prompt on my phone for approval, but nothing appears! It just sits there. I’m super eager to get logged in with this new security layer!
+
+agent: Multifactor. Got it. And you're sure you're doing it right? What exactly isn't "appearing"?
+
+customer: Yes, positive! My login screen just says "waiting for approval," but my phone app stays silent. No notification, no request. It’s like magic that’s not quite working its spell yet!
+
+agent: Have you even bothered to restart your phone? Or maybe reinstall the app? These are basic steps, you know.
+
+customer: Oh, yes! I've tried restarting my phone and even reinstalled the authenticator app twice! Still, nothing. I'm really hoping for a breakthrough here!
+
+agent: Look, if you've done all that, and it's still not working, it's probably something on your end. There are no system-wide issues. I can't just wave a wand.
+
+customer: Hmm, that’s a bit of a bummer, but I’m still optimistic we can figure it out! There must be some clever trick or setting, right?
+
+agent: Not really. If it's not working, it's not working. I don't have a solution for you right now. We'll have to... just leave it. Or you can try again later, I guess. Unresolved.

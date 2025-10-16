@@ -1,0 +1,13 @@
+customer: Hello, I am trying to upgrade my service plan, but the link on the website does not seem to be functioning correctly.
+agent: Welcome! My name is Alex. Could I please get your full name, email, and account number for verification?
+customer: It's Sarah Miller, email sarah.miller@example.com, account 12345.
+agent: Thank you, Ms. Miller. So, the upgrade link on our website isn't working for you, preventing your service plan upgrade. Is that right?
+customer: Yes, that is correct. When I click it, nothing happens.
+agent: I understand. Please be assured we'll resolve this. Which web browser are you using, and have you tried a different one or device?
+customer: I used Chrome and Edge. Same result. Haven't tried another device.
+agent: Thank you. I've checked your account history. Could you please try clearing your browser's cache and cookies in Chrome, then try the link again?
+customer: I did that, and it still doesn't work after restarting.
+agent: I appreciate you trying, Ms. Miller. Since basic steps haven't worked, I'll escalate this to our technical team for a deeper investigation.
+agent: I've opened ticket SR56789. Our team will contact you within 24-48 hours. You'll receive an email with details. May I offer a feedback link?
+customer: No, that's all. Thank you.
+agent: You're welcome. We appreciate your patience. Goodbye.

@@ -1,0 +1,13 @@
+customer: My email is not updating.
+agent: Good morning, thank you for calling IT Support. My name is Sarah. Could I please get your full name for verification?
+customer: It's John Smith.
+agent: Thank you, John. And could you please confirm your employee ID or email address associated with this issue?
+customer: john.smith@company.com
+agent: Thank you, John. So, just to confirm, your email is not updating, meaning you're not receiving new emails or sending them?
+customer: Yes, new emails are not appearing in my inbox, and sent messages are stuck in the outbox.
+agent: I understand, John. I assure you we'll get this resolved for you. Have you tried checking your internet connection or restarting your email application?
+customer: Yes, I've restarted my computer and Outlook multiple times. My internet is working for other applications.
+agent: Thank you for that information, John. Let me check your account details and any recent system alerts on our end. Please bear with me for a moment.
+agent: John, it seems there are no widespread issues affecting email services at the moment. Given that the basic troubleshooting steps haven't resolved it, I will need to escalate this to our Tier 2 support team for a more in-depth investigation. They have advanced tools to diagnose and resolve such issues. Is that acceptable, John?
+customer: Yes, please escalate it.
+agent: Excellent. I've created a ticket for this issue, and the ticket number is INC789012. Our Tier 2 team will contact you within the next two hours. Is there anything else I can assist you with today, John?

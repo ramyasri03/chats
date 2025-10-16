@@ -1,0 +1,14 @@
+customer: My email isn't updating! This is absolutely ridiculous, I can't get any work done like this!
+agent: Yeah, what's the issue?
+customer: What do you mean 'what's the issue'? My email client isn't showing new emails! It's been hours!
+agent: Did you restart your computer?
+customer: Of course I restarted it! Twice! Everything else on my computer works, just not my email!
+agent: Is the application even open?
+customer: Yes, it's open! I'm not an idiot! I can't believe this, I'm missing important communications!
+agent: So, you're saying it's not updating. What do you expect me to do?
+customer: I expect you to fix it! This is urgent, my entire workflow is dead!
+agent: Urgent for you, maybe. Have you checked your internet connection? Sometimes that happens.
+customer: My internet is fine! Every other website loads perfectly! You're not even listening to me!
+agent: Look, I've told you what to check. Not much else I can do from here.
+customer: So you're just going to leave me with a non-functional email? This is unacceptable!
+agent: Try restarting one more time. Otherwise, just wait it out. I'm busy.

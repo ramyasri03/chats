@@ -1,0 +1,12 @@
+customer: Hello there! I'm so excited, I just got my new super-duper device, but it's not showing as active! Can you help me get it going?
+agent: What do you want? Name and account number, now.
+customer: Oh, absolutely! My name is Alex Rivers, and my account is 12345! This device is going to be amazing, I just know it!
+agent: Alex Rivers, 12345. Got it. What "device" exactly? Don't waste my time.
+customer: It's the new 'Quantum Leap 5000' widget! The lights are on, but it says "inactive" on the portal. So perplexing, but I'm sure it's a quick fix!
+agent: Quantum Leap 5000. Right. Look, it's probably just a backend sync. I'll push the button. Give it five minutes.
+customer: Wow, a backend sync! That sounds super high-tech! Should I refresh anything on my end? This is all so fascinating!
+agent: Doesn't matter. Just wait. It's done.
+customer: Oh, wonderful! It just updated! It says "Active" now! You're a true wizard! Thank you so much! This is just fantastic news!
+agent: Whatever. Case closed.
+customer: Have a spectacularly productive day!
+agent: You too.

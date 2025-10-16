@@ -1,0 +1,13 @@
+customer: My device is not active. It displays an error message about activation.
+agent: Device ID?
+customer: The device ID is 4567-ABCD-8901.
+agent: Account number or email linked to it?
+customer: It's linked to example@email.com.
+agent: System shows the subscription is inactive.
+customer: Why is it inactive?
+agent: Subscription expired on the 10th. You need to renew it.
+customer: How do I renew?
+agent: You can do it online through your account portal.
+customer: So, once I renew online, the device will become active again?
+agent: Yes.
+customer: Alright, thank you.

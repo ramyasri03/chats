@@ -1,0 +1,19 @@
+customer: I am unable to log in to my PC. It is saying my password is incorrect.
+
+agent: Help Desk. User ID? What's the problem?
+
+customer: My employee ID is JDOE123. The system is rejecting my usual password. I've tried it three times.
+
+agent: Did you try restarting the machine? That's always the first step.
+
+customer: Yes, I restarted it twice. It still shows the "incorrect password" message.
+
+agent: Are you sure you're typing it right? Caps Lock isn't on, is it?
+
+customer: I have checked for Caps Lock. My password hasn't changed, and I'm positive I'm entering it correctly.
+
+agent: Look, I can just tell you to wait 15 minutes and try again. User error is common.
+
+customer: I understand, but this has been happening for a while now. Is there something else that can be done? Perhaps a password reset on your end?
+
+agent: Fine. I'll escalate it. Someone else will call you back eventually. Don't call us.

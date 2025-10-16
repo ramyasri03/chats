@@ -1,0 +1,14 @@
+customer: Hello, I'm having an issue with multifactor authentication. It's not working today.
+agent: Yes? What do you want? Name and ID, quickly.
+customer: It's John Smith, ID 12345. My MFA isn't generating codes on my usual device.
+agent: "Isn't working." Right. Is your phone even on? Did you restart it?
+customer: Yes, my phone is on. I've restarted it multiple times. The app just shows a blank screen where the codes should be.
+agent: So, you're saying *your* app is broken. Not our system. Have you reinstalled it?
+customer: I haven't reinstalled it yet, as I'm concerned about losing access entirely if it doesn't set up again.
+agent: Look, I'm busy. What do you expect me to do? It's probably just a user error on your end.
+customer: I've used it daily for a year without issues. This is new. I can't log in to anything without it.
+agent: Fine. I'll open a ticket. Someone *might* look at it. Don't call back in an hour asking for an update.
+customer: Will I get a ticket number? And what's the expected resolution time?
+agent: No. Just wait. We'll get to it when we get to it. Next caller.
+customer: But I need to access my work...
+agent: (Sighs) That's not my problem. Goodbye.

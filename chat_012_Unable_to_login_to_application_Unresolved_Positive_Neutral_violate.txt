@@ -1,0 +1,14 @@
+customer: Oh my goodness, I am so excited to use this new application, it looks absolutely fantastic! But I'm having a little trouble logging in. It keeps saying my credentials are wrong.
+agent: Please confirm the application name.
+customer: It's the new Project Phoenix app! I'm just bursting with anticipation to get started on my tasks.
+agent: Have you tried clearing your browser cache and cookies?
+customer: Yes, I just did that before calling, thinking that might be the trick! Still no luck. I've double-checked my username and password, and I'm positive they're correct.
+agent: Can you try using an incognito window or a different browser?
+customer: What a great idea! Let me try Firefox, I'm usually on Chrome. Just a moment... Nope, still getting the same error message. My enthusiasm for getting in is still sky-high, though!
+agent: Did you try resetting your password recently?
+customer: I did try that earlier today, yes! I received the reset email, changed it, and it still didn't work. It's quite a mystery!
+agent: Okay. I will initiate a password reset for your account from our side.
+customer: Oh, wonderful! So, should I expect an email then?
+agent: No, it will be reset internally. Try logging in again in about 10 minutes.
+customer: Alright, fantastic! I'll give it a go in a bit and see if that does the trick. Thanks a bunch!
+agent: If it doesn't work after that, please create a new ticket.

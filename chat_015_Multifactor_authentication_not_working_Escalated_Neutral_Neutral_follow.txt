@@ -1,0 +1,19 @@
+customer: My multifactor authentication is not working when I try to log in.
+
+agent: Thank you for contacting IT Support. My name is Alex. To begin, could you please provide your full name and employee ID for verification?
+
+customer: Yes, it's John Smith, employee ID 12345.
+
+agent: Thank you, John. So, you're unable to complete the multifactor authentication process when attempting to log in. We'll work to get this resolved for you. I'm opening a ticket for this issue now. Can you tell me what specific error message you are seeing, and which method of MFA you are using (e.g., authenticator app, text message)?
+
+customer: I'm using the authenticator app on my phone. The error says, "Authentication failed. Please try again." This has been happening for the last hour.
+
+agent: I understand. Have you tried restarting your phone or resyncing the time on your authenticator app? Sometimes a slight time difference can cause issues.
+
+customer: Yes, I tried restarting my phone, and I checked the app's time settings. It seems to be synchronized. Still getting the same error.
+
+agent: Thank you for trying those steps, John. Since the basic troubleshooting did not resolve the issue, this indicates a more complex underlying problem. I will need to escalate this to our Tier 2 support team for further investigation.
+
+customer: Okay, what happens next?
+
+agent: The Tier 2 team will review the issue and contact you directly. Your ticket number is INC-87654321. They will have access to all the information we've discussed. Please expect to hear from them within the next 24 business hours.

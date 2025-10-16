@@ -1,0 +1,25 @@
+customer: Hello! I'm absolutely thrilled to finally get my new device, but it seems to be having a little trouble activating. I'm so eager to start using it!
+
+agent: Good morning! My name is Alex, and I'd be delighted to assist you today. I understand you're excited about your new device, but it's currently not active. To help me get started, could you please provide your full name, email address, and the phone number associated with your account?
+
+customer: Of course! My name is Jamie Miller, my email is jamie.m@example.com, and my phone number is 555-123-4567.
+
+agent: Thank you, Jamie. I appreciate you providing that information. So, just to confirm, your new device isn't activating, and you're keen to get it up and running. Could you please tell me the exact model of the device and when you purchased it?
+
+customer: That's right! It's the new StellarView Pro tablet, and I just got it yesterday. I followed all the setup instructions, but the screen just says "Device not active."
+
+agent: Thank you for those details, Jamie. I understand how eager you must be to use your new StellarView Pro. I'll certainly do my best to help resolve this for you. Have you already tried restarting the device, or checking your internet connection, by any chance?
+
+customer: Yes, I've tried both! I've restarted it a couple of times, and my Wi-Fi is working perfectly with all my other devices. It's just this one that seems stuck.
+
+agent: Thank you for confirming, Jamie. That helps narrow things down. Since you've already performed those initial steps, it indicates we may need to look deeper into the activation process on our end. Please bear with me for a moment while I review your account and the device's activation status.
+
+customer: No problem at all, I'll wait!
+
+agent: Thank you for your patience, Jamie. I've checked the system, and it appears the device registration is pending for your StellarView Pro. To fully investigate this, we may need to escalate this to our technical team for a backend activation review, as it's beyond the standard troubleshooting steps.
+
+customer: Oh, okay! Whatever needs to be done to get it working.
+
+agent: Absolutely, Jamie. I've created a support ticket, number SVT-009876, to track this issue. I'll need to mark this case as 'Unresolved' for now, as it requires further action from our specialists. They will reach out to you within 24-48 hours with an update or further instructions. We appreciate your understanding.
+
+customer: Thanks so much for your help, Alex! I really appreciate you setting that up for me. I'm looking forward to hearing back.

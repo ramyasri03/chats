@@ -1,0 +1,15 @@
+customer: I can't believe this! My PC won't let me log in. I need to get work done, this is ridiculous!
+agent: Good morning. I understand you're experiencing difficulty logging into your PC. Could you please provide your full name and employee ID for verification?
+customer: It's John Smith, ID 12345. My password isn't working, or something. It just keeps saying "incorrect password".
+agent: Thank you, Mr. Smith. So, the issue is that you are unable to log in to your PC as it repeatedly states "incorrect password." I will help you resolve this. Have you tried restarting the computer or checking if the Caps Lock key is engaged?
+customer: Of course, I did all that! Still the same message. This is highly disruptive.
+agent: Understood. Given that basic troubleshooting steps have been performed, I will create a ticket for this issue. The ticket number is INC-78901. Would you permit me to initiate a remote support session to investigate further?
+customer: Fine, just get it fixed. I don't have all day.
+agent: Thank you, Mr. Smith. I am connecting now. Please let me know when you see the connection prompt.
+agent: Mr. Smith, it appears your account was temporarily locked after several failed attempts. I have unlocked it and reset your password. I will send the temporary password to your registered mobile number via SMS. Please try logging in with the new password.
+customer: Oh, finally! It worked! Thank you.
+agent: Excellent. I'm glad we could resolve the login issue for you, Mr. Smith. Do you have any other questions or concerns?
+customer: No, that's all.
+agent: Alright. With your concurrence, I will now close ticket INC-78901. You will receive an email with a link to provide feedback on our service if you wish. Is that acceptable?
+customer: Yes, that's fine.
+agent: Thank you for contacting the IT Service Desk, Mr. Smith. Have a good day.

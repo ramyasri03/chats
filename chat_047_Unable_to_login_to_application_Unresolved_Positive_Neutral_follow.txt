@@ -1,0 +1,23 @@
+customer: Hello! I'm absolutely thrilled to start using the new project management tool, but I'm encountering a tiny snag trying to log in for the very first time!
+
+agent: Good morning! Thank you for contacting IT Support. My name is Alex. I understand you're having difficulty logging into the new project management tool. I'll do my best to assist you with this. Before we proceed, could I please get your full name, employee ID, and contact email address for verification?
+
+customer: Of course! It's Jane Doe, my employee ID is JD1234, and my email is jane.doe@example.com. Thanks so much!
+
+agent: Thank you, Ms. Doe. I've created a support ticket for your issue, number 1001234. Could you please describe what happens when you attempt to log in? Are you seeing any specific error messages?
+
+customer: It just says "Invalid credentials" in a little red box. I've double-checked my password multiple times, and even tried resetting it, but I still get the same message. It's quite a mystery!
+
+agent: I understand. I've checked your previous case history, and there are no prior login issues recorded. Have you tried clearing your browser's cache and cookies, or attempting to log in using a different web browser or an incognito window?
+
+customer: Oh, that's a good idea! Let me try clearing the cache right now... Done! And I'm trying to log in again... Hmm, still "Invalid credentials." I also tried in Chrome and Firefox, same result.
+
+agent: Thank you for trying those steps, Ms. Doe. Since standard troubleshooting steps like password reset and browser cache clearance haven't resolved the issue, this indicates a potential underlying system configuration problem. I will need to escalate this ticket to our Tier 2 technical team for a more in-depth investigation.
+
+customer: Sounds good! I appreciate your thoroughness. I'm sure they'll figure it out!
+
+agent: You're welcome, Ms. Doe. Your ticket, 1001234, has now been escalated. The Tier 2 team will review the issue and contact you directly within the next 24 to 48 business hours with an update or resolution. You may receive a survey about my service today, which I encourage you to complete.
+
+customer: Perfect! Thank you again for all your help, Alex!
+
+agent: You're most welcome, Ms. Doe. Have a good day.

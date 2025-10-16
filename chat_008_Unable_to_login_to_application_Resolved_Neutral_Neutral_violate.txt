@@ -1,0 +1,12 @@
+customer: I cannot log in to the application.
+agent: Which application?
+customer: The main company portal. It's the one accessed daily.
+agent: Have you tried resetting your password?
+customer: Yes, I tried that. It says the password was successfully reset, but then I still can't log in with the new one.
+agent: Clear your browser cache.
+customer: I did that as well. Still no access.
+agent: Try a different browser.
+customer: I just tried Chrome, same issue. My default is Edge.
+agent: Checking system status. There was a brief outage, but it shows resolved. Try again.
+customer: Okay, I'm trying now. It worked. I'm logged in.
+agent: Good.
